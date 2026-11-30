@@ -805,3 +805,11 @@ html.pre .ai-hero .title { animation: none; opacity: .06; filter: brightness(.5)
 /* home: who-I-am now sits above the section menu (user's order) */
 @media (max-width: 640px) { .hero .tagline { margin-top: 6px; } }
 @media (min-width: 641px) { .hero .tagline { margin-top: 10px; margin-bottom: 14px; } }
+/* desktop home: no stone bars or road dashes; the tagline drops below the wing tips, the gold hairline sits under it, then the menu */
+@media (min-width: 641px) {
+  .hero .tagline { font-size: clamp(18px, 1.45vw, 28px); }
+  .hero .dash { display: none; }
+  .hero .tagline { margin-top: clamp(70px, 10vw, 190px); margin-bottom: 0; }
+  .hero .tagline::after { display: block; margin-top: clamp(18px, 2vw, 26px); }
+  .hero .menu { padding-block: clamp(10px, 1.6vw, 20px) clamp(20px, 3vw, 40px); }
+}
